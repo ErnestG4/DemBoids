@@ -1,5 +1,12 @@
 # Licensing
 
+**DemBoids** (this repository) is Dinghy with the DemBoids app on top. DemBoids' own files (`firmware/src/demboids.c`, `firmware/voice/`,
+`DEMBOIDS.md`) are AGPL-3.0-or-later (`LICENSE.AGPL`). Changes made here to Dinghy's own files stay under GPL-3.0-only, as those files are.
+The bird sounds in `firmware/src/demboids_kit.h` keep each recording's licence, listed with its author in `firmware/src/KIT_CREDITS.md`.
+The rest of this file is Dinghy's own.
+
+---
+
 Dinghy is free software under the GNU General Public License, version 3 only (`GPL-3.0-only`, full text in
 `LICENSE`). You may use, study, change and share it. If you give someone a firmware built from it, give them its
 complete source under the same licence too.
